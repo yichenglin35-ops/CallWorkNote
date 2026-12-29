@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o CallNoteV2.zip
+        run: unzip -o CallNoteV3.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
